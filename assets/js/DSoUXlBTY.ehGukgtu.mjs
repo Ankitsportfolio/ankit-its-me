@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.myuD9Iuq.mjs";import{E as t,V as n}from"./framer.u8SUxSWU.mjs";var r,i,a,o=e((()=>{n(),t.loadFonts([]),r=[{explicitInter:!0,fonts:[]}],i=[`.framer-gQuzH .framer-styles-preset-12bxa5r:not(.rich-text-wrapper), .framer-gQuzH .framer-styles-preset-12bxa5r.rich-text-wrapper a {  }`],a=`framer-gQuzH`}));export{o as i,i as n,r,a as t};
+//# sourceMappingURL=DSoUXlBTY.ehGukgtu.mjs.map
